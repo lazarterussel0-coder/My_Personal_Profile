@@ -1,0 +1,131 @@
+/* Make width and padding easier to control. */
+* {
+  box-sizing: border-box;
+}
+
+/* Style and center the whole page. */
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 32px 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eef4ff;
+  color: #26324a;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  transition: background-color 300ms ease;
+}
+
+/* Keep the profile content centered and limit its width. */
+.profile-card {
+  width: 100%;
+  max-width: 520px;
+  border: 4px solid #4353a3;
+  border-radius: 15px;
+  padding: 36px;
+  text-align: center;
+}
+
+/* Keep the portrait cropped inside the circular border. */
+.profile-picture-frame {
+  width: 250px;
+  height: 250px;
+  margin: 0 auto;
+  border: 4px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #d4def4;
+  overflow: hidden;
+}
+
+.profile-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  transform: scale(1.4);
+}
+
+/* Headings and paragraph text. */
+h1 {
+  margin: 18px 0 10px;
+  color: #4353a3;
+  font-size: 2rem;
+}
+
+.intro {
+  margin: 0 auto 24px;
+  color: #526078;
+  line-height: 1.65;
+}
+
+/* The interests section and its list. */
+.interests {
+  padding: 18px 20px;
+  border-radius: 12px;
+  background: #f5f7ff;
+  text-align: left;
+}
+
+h2 {
+  margin: 0 0 10px;
+  color: #344780;
+  font-size: 1.15rem;
+}
+
+ul {
+  margin: 0;
+  padding-left: 22px;
+  color: #526078;
+  line-height: 1.8;
+}
+
+/* Put the buttons next to each other with space between them. */
+.actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #5c6ac4;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  background: #4655ad;
+}
+
+/* Give the second button a different color. */
+button.secondary {
+  background: #258579;
+}
+
+button.secondary:hover {
+  background: #1b6d63;
+}
+
+/* Show a visible outline when a button is selected with the keyboard. */
+button:focus-visible {
+  outline: 3px solid #f0b429;
+  outline-offset: 3px;
+}
+
+/* Use less space on narrow screens. */
+@media (max-width: 420px) {
+  .profile-card {
+    padding: 26px 20px;
+  }
+}
