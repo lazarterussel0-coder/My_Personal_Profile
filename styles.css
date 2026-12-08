@@ -1,9 +1,7 @@
-/* Make width and padding easier to control. */
 * {
   box-sizing: border-box;
 }
 
-/* Style and center the whole page. */
 body {
   min-height: 100vh;
   margin: 0;
@@ -18,7 +16,6 @@ body {
   transition: background-color 300ms ease;
 }
 
-/* Keep the profile content centered and limit its width. */
 .profile-card {
   width: 100%;
   max-width: 520px;
@@ -28,7 +25,6 @@ body {
   text-align: center;
 }
 
-/* Keep the portrait cropped inside the circular border. */
 .profile-picture-frame {
   width: 250px;
   height: 250px;
@@ -48,7 +44,6 @@ body {
   transform: scale(1.4);
 }
 
-/* Headings and paragraph text. */
 h1 {
   margin: 18px 0 10px;
   color: #4353a3;
@@ -61,7 +56,6 @@ h1 {
   line-height: 1.65;
 }
 
-/* The interests section and its list. */
 .interests {
   padding: 18px 20px;
   border-radius: 12px;
@@ -82,7 +76,6 @@ ul {
   line-height: 1.8;
 }
 
-/* Put the buttons next to each other with space between them. */
 .actions {
   display: flex;
   justify-content: center;
@@ -108,7 +101,6 @@ button:hover {
   background: #4655ad;
 }
 
-/* Give the second button a different color. */
 button.secondary {
   background: #258579;
 }
@@ -117,13 +109,11 @@ button.secondary:hover {
   background: #1b6d63;
 }
 
-/* Show a visible outline when a button is selected with the keyboard. */
 button:focus-visible {
   outline: 3px solid #f0b429;
   outline-offset: 3px;
 }
 
-/* Use less space on narrow screens. */
 @media (max-width: 420px) {
   .profile-card {
     padding: 26px 20px;
